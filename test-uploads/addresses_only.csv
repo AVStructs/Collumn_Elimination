@@ -1,0 +1,6 @@
+location_id,address,latitude,longitude,demand,is_depot
+DEPOT,1 Broadway New York NY,,,0,true
+STOP_A,350 5th Ave New York NY,,,2,false
+STOP_B,100 7th Ave New York NY,,,1,false
+STOP_C,1 World Trade Center New York NY,,,2,false
+STOP_D,11 Madison Ave New York NY,,,1,false

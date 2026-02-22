@@ -1,0 +1,11 @@
+location_id,address,latitude,longitude,demand,is_depot
+DEPOT,,40.7128,-74.0060,0,true
+STOP_01,,40.718,-74.008,2,false
+STOP_02,,40.710,-74.012,1,false
+STOP_03,,40.722,-74.004,3,false
+STOP_04,,40.708,-74.018,2,false
+STOP_05,,40.716,-74.020,1,false
+STOP_06,,40.724,-74.014,2,false
+STOP_07,,40.706,-74.006,1,false
+STOP_08,,40.720,-74.022,3,false
+STOP_09,,40.714,-74.016,2,false

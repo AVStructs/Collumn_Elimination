@@ -1,0 +1,6 @@
+location_id,address,latitude,longitude,demand,is_depot
+Warehouse,,40.7128,-74.0060,0,true
+Customer_A,,40.72,-74.01,1,false
+Customer_B,,40.71,-74.02,1,false
+Customer_C,,40.73,-74.00,1,false
+Customer_D,,40.715,-74.015,2,false
